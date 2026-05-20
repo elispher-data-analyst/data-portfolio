@@ -10,7 +10,7 @@
 ### ✅ Completed
 | Project | Description | Tools |
 |---------|-------------|-------|
-| [Royal Data Purge Challenge](./royal-data-purge) | 10-day data cleaning pipeline producing clean_users.csv and invalid_users.txt. Covers loops, validation, file handling, structured reporting. | Python, CSV |
+| [data-engineering-python-foundations](https://github.com/elispher-data-analyst/data-engineering-python-foundations) | 10-day data cleaning pipeline producing clean_users.csv and invalid_users.txt. Covers loops, validation, file handling, structured reporting. | Python, CSV |
 
 ---
 
